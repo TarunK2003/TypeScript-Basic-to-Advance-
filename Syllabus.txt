@@ -1,0 +1,84 @@
+// basic types
+// Primitive type (number , string , boolean) and Refrence type
+// Arrays 
+// Tuples 
+// Enums
+// Any , Unknown , Void  , Null , Undefined , Never  
+
+------------------------------------------------------------
+
+// Introduction to Type Inference & Type Annotations 
+.  Type Inference
+. Understanding type inference 
+. Type Annotations
+
+------------------------------------------------------------
+// Inference and Type Aliases
+// Defining inference
+// Using interfaces to define object shapes
+// Extending interfaces
+// Type Aliases
+// Intersection types
+// Union Types
+------------------------------------------------------------
+Interface ka kaam ha object ka shape bata na 
+and Type ka kaam ha apne khud ke user type bta na 
+
+------------------------------------------------------------
+??fundamental of classes and objects
+.classes and objects
+. class defination 
+. this(keyword)
+. Constructor 
+. Access modifications (public , private , propected)
+. Readonly properties 
+. optional properties
+. parameter propertirs
+. Getter and setters
+. Statics members
+. Abstract classes and methods
+
+----------------------------------------------------------
+//Constructor -> ak asi machine jo kuch fonal consumer product bana rehi ha use hm constructor kha the ha
+
+
+--------------------------------------------------------------
+// Introduction to Function 
+. Function Types 
+. Optional and default parameter
+. Rest parameter
+. Overloads
+
+
+
+/*---------------------------------------------------------------*/
+//Exporting and Importing modules
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
